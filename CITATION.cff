@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this technical report and reproducibility package. Include the version DOI when available."
+type: dataset
+title: "When a Small Residual Does Not Identify the Ground State"
+authors:
+  - family-names: Arginbayev
+    given-names: Karim
+    affiliation: "Independent Researcher, Kazakhstan"
+version: 1.0.0
+keywords:
+  - research software validation
+  - spectral gap
+  - double-well potential
+  - reproducible research
+  - RAIRR
+preferred-citation:
+  type: report
+  title: "When a Small Residual Does Not Identify the Ground State"
+  authors:
+    - family-names: Arginbayev
+      given-names: Karim
+      affiliation: "Independent Researcher, Kazakhstan"
+  year: 2026
+  version: 1.0.0
