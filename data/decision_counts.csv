@@ -1,4 +1,4 @@
-method,true_accept,false_accept,true_reject,false_reject,abstain_true,abstain_false
+﻿method,true_accept,false_accept,true_reject,false_reject,abstain_true,abstain_false
 ordinary,36,12,78,0,0,0
 single,36,0,84,0,0,6
 cluster,66,0,54,0,6,0

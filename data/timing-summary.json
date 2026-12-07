@@ -1,0 +1,58 @@
+{
+  "audit": {
+    "matching_case_keys": 126,
+    "matching_fields_per_case": [
+      "true_single",
+      "true_cluster",
+      "ordinary",
+      "ordinary_ritz",
+      "single",
+      "single_reason",
+      "cluster",
+      "cluster_reason"
+    ],
+    "mixture_residual_identity_error": 6.59845442174678e-16
+  },
+  "timing_ms": {
+    "ritz_reference_setup": {
+      "median_wall_ms": 6.09637,
+      "min_wall_ms": 6.03373,
+      "max_wall_ms": 6.9825,
+      "median_cpu_ms": 6.25,
+      "min_cpu_ms": 4.6875,
+      "max_cpu_ms": 7.8125
+    },
+    "grid_spectrum_setup": {
+      "median_wall_ms": 1.98665,
+      "min_wall_ms": 1.97479,
+      "max_wall_ms": 2.06098,
+      "median_cpu_ms": 1.5625,
+      "min_cpu_ms": 1.5625,
+      "max_cpu_ms": 3.125
+    },
+    "fixed_only": {
+      "median_wall_ms": 0.07081080000000001,
+      "min_wall_ms": 0.07009960000000001,
+      "max_wall_ms": 0.07435,
+      "median_cpu_ms": 0.0625,
+      "min_cpu_ms": 0.0625,
+      "max_cpu_ms": 0.09375
+    },
+    "archived_full": {
+      "median_wall_ms": 0.1372174,
+      "min_wall_ms": 0.1354342,
+      "max_wall_ms": 0.1392264,
+      "median_cpu_ms": 0.125,
+      "min_cpu_ms": 0.125,
+      "max_cpu_ms": 0.15625
+    },
+    "paired_full_minus_fixed": {
+      "median_wall_ms": 0.0661272,
+      "min_wall_ms": 0.063339,
+      "max_wall_ms": 0.068706,
+      "median_cpu_ms": 0.0625,
+      "min_cpu_ms": 0.03125,
+      "max_cpu_ms": 0.09375
+    }
+  }
+}

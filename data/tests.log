@@ -1,0 +1,14 @@
+test_cluster_abstention_is_not_rejection (test_spectral_experiment.SpectralChecks.test_cluster_abstention_is_not_rejection) ... ok
+test_coincident_numerical_levels_are_treated_as_unresolved (test_spectral_experiment.SpectralChecks.test_coincident_numerical_levels_are_treated_as_unresolved) ... ok
+test_controls_and_wrong_level (test_spectral_experiment.SpectralChecks.test_controls_and_wrong_level) ... ok
+test_equal_mix_rayleigh_residual_and_true_distance_on_all_grids (test_spectral_experiment.SpectralChecks.test_equal_mix_rayleigh_residual_and_true_distance_on_all_grids) ... ok
+test_false_accept_is_replaced_by_abstention_with_cluster_acceptance (test_spectral_experiment.SpectralChecks.test_false_accept_is_replaced_by_abstention_with_cluster_acceptance) ... ok
+test_harmonic_levels_and_second_order_convergence (test_spectral_experiment.SpectralChecks.test_harmonic_levels_and_second_order_convergence) ... ok
+test_state_claims_are_invariant_under_global_sign (test_spectral_experiment.SpectralChecks.test_state_claims_are_invariant_under_global_sign) ... ok
+test_unresolved_reference_gap_does_not_reject_a_correct_state (test_spectral_experiment.SpectralChecks.test_unresolved_reference_gap_does_not_reject_a_correct_state) ... ok
+test_weighted_spectrum_orthonormality_and_parity (test_spectral_experiment.SpectralChecks.test_weighted_spectrum_orthonormality_and_parity) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.066s
+
+OK

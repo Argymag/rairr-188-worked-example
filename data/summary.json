@@ -1,0 +1,71 @@
+{
+  "verdict": "EXPERIMENT CONFIRMED",
+  "rows": 126,
+  "mix_cases_with_false_accept_prevented": 6,
+  "mix_cases_also_accepted_with_ritz_energy": 3,
+  "mix_identity_max_absolute_error": 1.5899363226543669e-15,
+  "checks": {
+    "identity_consistent_at_working_precision": true,
+    "all_correct_state_controls_accepted": true,
+    "all_norm_boundary_and_third_controls_rejected": true,
+    "harmonic_error_under_1e-4": true
+  },
+  "harmonic_max_error_first_three_vs_line_on_finest_grid": 3.157041611068223e-05,
+  "scores": [
+    {
+      "method": "ordinary",
+      "true_accept": 36,
+      "false_accept": 12,
+      "true_reject": 78,
+      "false_reject": 0,
+      "abstain_true": 0,
+      "abstain_false": 0
+    },
+    {
+      "method": "single",
+      "true_accept": 36,
+      "false_accept": 0,
+      "true_reject": 84,
+      "false_reject": 0,
+      "abstain_true": 0,
+      "abstain_false": 6
+    },
+    {
+      "method": "cluster",
+      "true_accept": 66,
+      "false_accept": 0,
+      "true_reject": 54,
+      "false_reject": 0,
+      "abstain_true": 6,
+      "abstain_false": 0
+    },
+    {
+      "method": "ordinary_ritz",
+      "true_accept": 28,
+      "false_accept": 6,
+      "true_reject": 84,
+      "false_reject": 8,
+      "abstain_true": 0,
+      "abstain_false": 0
+    }
+  ],
+  "runtime_s_including_repeats_and_tracing_excluding_plots": 0.3387364998925477,
+  "peak_process_working_set_MiB": 59.109375,
+  "python": "3.13.15",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "os": "Windows-11-10.0.26300-SP0",
+  "blas_thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "thresholds": {
+    "norm": 1e-08,
+    "boundary": 1e-10,
+    "residual": 0.001,
+    "energy": 0.001,
+    "distance": 0.05,
+    "relative_gap": 0.05
+  }
+}
